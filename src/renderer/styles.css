@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-board-bg: #d4c89a;
+  --color-board-hole: #333;
+  --color-rail-pos: #ef4444;
+  --color-rail-neg: #3b82f6;
+  --color-trench: #8b7355;
+  --color-esp32: #0d9488;
+  --color-led-red: #ef4444;
+  --color-led-green: #22c55e;
+  --color-led-yellow: #eab308;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}

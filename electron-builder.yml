@@ -1,0 +1,23 @@
+appId: com.circuitpilot.app
+productName: CircuitPilot
+files:
+  - dist/**
+  - dist-electron/**
+  - package.json
+extraResources:
+  - from: assets/icons
+    to: icons
+mac:
+  target:
+    - dmg
+  category: public.app-category.developer-tools
+  icon: assets/icons/icon.icns
+win:
+  target:
+    - nsis
+  icon: assets/icons/icon.ico
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+directories:
+  output: release
